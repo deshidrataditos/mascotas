@@ -1,0 +1,568 @@
+{
+  "version": 1,
+  "filesScanned": 76,
+  "unreadable": [],
+  "skipped": [],
+  "findings": [
+    {
+      "rule": "focus-removed",
+      "family": "accessibility",
+      "severity": "noticeable",
+      "file": "components\\ui\\alert-dialog.tsx",
+      "line": 55,
+      "snippet": "'data-open:animate-in data-closed:animate-out data-closed:fade-out-0 data-open:fade-in-0 data-closed:zoom-out-95 data-op",
+      "message": "Focus outline removed with nothing in its place.",
+      "fix": "Keep a visible :focus-visible style in the palette: a 2px outline or ring with an offset."
+    },
+    {
+      "rule": "focus-removed",
+      "family": "accessibility",
+      "severity": "noticeable",
+      "file": "components\\ui\\attachment.tsx",
+      "line": 173,
+      "snippet": "className: cn('absolute inset-0 z-10 outline-none', className),",
+      "message": "Focus outline removed with nothing in its place.",
+      "fix": "Keep a visible :focus-visible style in the palette: a 2px outline or ring with an offset."
+    },
+    {
+      "rule": "focus-removed",
+      "family": "accessibility",
+      "severity": "noticeable",
+      "file": "components\\ui\\chart.tsx",
+      "line": 68,
+      "snippet": "\"flex aspect-video justify-center text-xs [&_.recharts-cartesian-axis-tick_text]:fill-muted-foreground [&_.recharts-cart",
+      "message": "Focus outline removed with nothing in its place.",
+      "fix": "Keep a visible :focus-visible style in the palette: a 2px outline or ring with an offset."
+    },
+    {
+      "rule": "focus-removed",
+      "family": "accessibility",
+      "severity": "noticeable",
+      "file": "components\\ui\\combobox.tsx",
+      "line": 146,
+      "snippet": "\"data-highlighted:bg-accent data-highlighted:text-accent-foreground not-data-[variant=destructive]:data-highlighted:**:t",
+      "message": "Focus outline removed with nothing in its place.",
+      "fix": "Keep a visible :focus-visible style in the palette: a 2px outline or ring with an offset."
+    },
+    {
+      "rule": "focus-removed",
+      "family": "accessibility",
+      "severity": "noticeable",
+      "file": "components\\ui\\combobox.tsx",
+      "line": 273,
+      "snippet": "className={cn('min-w-16 flex-1 outline-none', className)}",
+      "message": "Focus outline removed with nothing in its place.",
+      "fix": "Keep a visible :focus-visible style in the palette: a 2px outline or ring with an offset."
+    },
+    {
+      "rule": "focus-removed",
+      "family": "accessibility",
+      "severity": "noticeable",
+      "file": "components\\ui\\command.tsx",
+      "line": 76,
+      "snippet": "'w-full text-sm outline-hidden disabled:cursor-not-allowed disabled:opacity-50',",
+      "message": "Focus outline removed with nothing in its place.",
+      "fix": "Keep a visible :focus-visible style in the palette: a 2px outline or ring with an offset."
+    },
+    {
+      "rule": "focus-removed",
+      "family": "accessibility",
+      "severity": "noticeable",
+      "file": "components\\ui\\command.tsx",
+      "line": 97,
+      "snippet": "'no-scrollbar max-h-72 scroll-py-1 outline-none overflow-x-hidden overflow-y-auto',",
+      "message": "Focus outline removed with nothing in its place.",
+      "fix": "Keep a visible :focus-visible style in the palette: a 2px outline or ring with an offset."
+    },
+    {
+      "rule": "focus-removed",
+      "family": "accessibility",
+      "severity": "noticeable",
+      "file": "components\\ui\\command.tsx",
+      "line": 156,
+      "snippet": "\"data-selected:bg-muted data-selected:text-foreground data-selected:*:[svg]:text-foreground relative flex cursor-default",
+      "message": "Focus outline removed with nothing in its place.",
+      "fix": "Keep a visible :focus-visible style in the palette: a 2px outline or ring with an offset."
+    },
+    {
+      "rule": "focus-removed",
+      "family": "accessibility",
+      "severity": "noticeable",
+      "file": "components\\ui\\context-menu.tsx",
+      "line": 47,
+      "snippet": "className=\"isolate z-50 outline-none\"",
+      "message": "Focus outline removed with nothing in its place.",
+      "fix": "Keep a visible :focus-visible style in the palette: a 2px outline or ring with an offset."
+    },
+    {
+      "rule": "focus-removed",
+      "family": "accessibility",
+      "severity": "noticeable",
+      "file": "components\\ui\\context-menu.tsx",
+      "line": 56,
+      "snippet": "'data-open:animate-in data-closed:animate-out data-closed:fade-out-0 data-open:fade-in-0 data-closed:zoom-out-95 data-op",
+      "message": "Focus outline removed with nothing in its place.",
+      "fix": "Keep a visible :focus-visible style in the palette: a 2px outline or ring with an offset."
+    },
+    {
+      "rule": "focus-removed",
+      "family": "accessibility",
+      "severity": "noticeable",
+      "file": "components\\ui\\dialog.tsx",
+      "line": 56,
+      "snippet": "'fixed top-1/2 left-1/2 z-50 grid w-full max-w-[calc(100%-2rem)] -translate-x-1/2 -translate-y-1/2 gap-4 rounded-xl bg-p",
+      "message": "Focus outline removed with nothing in its place.",
+      "fix": "Keep a visible :focus-visible style in the palette: a 2px outline or ring with an offset."
+    },
+    {
+      "rule": "focus-removed",
+      "family": "accessibility",
+      "severity": "noticeable",
+      "file": "components\\ui\\drawer.tsx",
+      "line": 125,
+      "snippet": "'bg-popover text-popover-foreground text-sm data-[swipe-direction=down]:rounded-t-xl data-[swipe-direction=down]:border-",
+      "message": "Focus outline removed with nothing in its place.",
+      "fix": "Keep a visible :focus-visible style in the palette: a 2px outline or ring with an offset."
+    },
+    {
+      "rule": "focus-removed",
+      "family": "accessibility",
+      "severity": "noticeable",
+      "file": "components\\ui\\dropdown-menu.tsx",
+      "line": 36,
+      "snippet": "className=\"isolate z-50 outline-none\"",
+      "message": "Focus outline removed with nothing in its place.",
+      "fix": "Keep a visible :focus-visible style in the palette: a 2px outline or ring with an offset."
+    },
+    {
+      "rule": "focus-removed",
+      "family": "accessibility",
+      "severity": "noticeable",
+      "file": "components\\ui\\dropdown-menu.tsx",
+      "line": 45,
+      "snippet": "'z-50 max-h-(--available-height) w-(--anchor-width) min-w-32 origin-(--transform-origin) overflow-x-hidden overflow-y-au",
+      "message": "Focus outline removed with nothing in its place.",
+      "fix": "Keep a visible :focus-visible style in the palette: a 2px outline or ring with an offset."
+    },
+    {
+      "rule": "focus-removed",
+      "family": "accessibility",
+      "severity": "noticeable",
+      "file": "components\\ui\\hover-card.tsx",
+      "line": 41,
+      "snippet": "'data-open:animate-in data-closed:animate-out data-closed:fade-out-0 data-open:fade-in-0 data-closed:zoom-out-95 data-op",
+      "message": "Focus outline removed with nothing in its place.",
+      "fix": "Keep a visible :focus-visible style in the palette: a 2px outline or ring with an offset."
+    },
+    {
+      "rule": "clickable-div",
+      "family": "accessibility",
+      "severity": "noticeable",
+      "file": "components\\ui\\input-group.tsx",
+      "line": 52,
+      "snippet": "<div",
+      "message": "Click handler on a non-interactive element such as a div, span or article. Keyboard and screen reader users cannot reach it.",
+      "fix": "Use a <button> for actions and an <a href> for navigation. They come with focus, Enter and Space, and the right role."
+    },
+    {
+      "rule": "focus-removed",
+      "family": "accessibility",
+      "severity": "noticeable",
+      "file": "components\\ui\\input-otp.tsx",
+      "line": 58,
+      "snippet": "'dark:bg-input/30 border-input data-[active=true]:border-ring data-[active=true]:ring-ring/50 data-[active=true]:aria-in",
+      "message": "Focus outline removed with nothing in its place.",
+      "fix": "Keep a visible :focus-visible style in the palette: a 2px outline or ring with an offset."
+    },
+    {
+      "rule": "focus-removed",
+      "family": "accessibility",
+      "severity": "noticeable",
+      "file": "components\\ui\\menubar.tsx",
+      "line": 62,
+      "snippet": "'hover:bg-muted aria-expanded:bg-muted rounded-sm px-1.5 py-[2px] text-sm font-medium flex items-center outline-hidden s",
+      "message": "Focus outline removed with nothing in its place.",
+      "fix": "Keep a visible :focus-visible style in the palette: a 2px outline or ring with an offset."
+    },
+    {
+      "rule": "focus-removed",
+      "family": "accessibility",
+      "severity": "noticeable",
+      "file": "components\\ui\\navigation-menu.tsx",
+      "line": 119,
+      "snippet": "<NavigationMenuPrimitive.Popup className=\"bg-popover text-popover-foreground ring-foreground/10 rounded-lg shadow ring-1",
+      "message": "Focus outline removed with nothing in its place.",
+      "fix": "Keep a visible :focus-visible style in the palette: a 2px outline or ring with an offset."
+    },
+    {
+      "rule": "focus-removed",
+      "family": "accessibility",
+      "severity": "noticeable",
+      "file": "components\\ui\\popover.tsx",
+      "line": 40,
+      "snippet": "'bg-popover text-popover-foreground data-open:animate-in data-closed:animate-out data-closed:fade-out-0 data-open:fade-i",
+      "message": "Focus outline removed with nothing in its place.",
+      "fix": "Keep a visible :focus-visible style in the palette: a 2px outline or ring with an offset."
+    },
+    {
+      "rule": "focus-removed",
+      "family": "accessibility",
+      "severity": "noticeable",
+      "file": "components\\ui\\tabs.tsx",
+      "line": 76,
+      "snippet": "className={cn('flex-1 text-sm outline-none', className)}",
+      "message": "Focus outline removed with nothing in its place.",
+      "fix": "Keep a visible :focus-visible style in the palette: a 2px outline or ring with an offset."
+    },
+    {
+      "rule": "focus-removed",
+      "family": "accessibility",
+      "severity": "noticeable",
+      "file": "components\\ui\\toast.tsx",
+      "line": 32,
+      "snippet": "'pointer-events-none fixed inset-x-4 bottom-4 z-50 mx-auto w-auto max-w-sm outline-none sm:right-4 sm:left-auto sm:mx-0 ",
+      "message": "Focus outline removed with nothing in its place.",
+      "fix": "Keep a visible :focus-visible style in the palette: a 2px outline or ring with an offset."
+    },
+    {
+      "rule": "tracked-caps-label",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "app\\globals.css",
+      "line": 252,
+      "snippet": "text-transform: uppercase;",
+      "message": "Small label in tracked capitals, the eyebrow above every section.",
+      "fix": "Use sentence case in the body face, one step smaller, without letter spacing. Or delete the label and let the heading carry the section."
+    },
+    {
+      "rule": "status-dot",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "app\\globals.css",
+      "line": 261,
+      "snippet": "width: 7px;",
+      "message": "Small colored dot. Decorative dots next to labels are a common generated tell.",
+      "fix": "Keep it only if it shows a real status the user acts on, with a text label or shape, never color alone. Otherwise delete it."
+    },
+    {
+      "rule": "hover-scale",
+      "family": "motion",
+      "severity": "minor",
+      "file": "app\\globals.css",
+      "line": 314,
+      "snippet": ".button.primary:hover {",
+      "message": "Cards that grow on hover.",
+      "fix": "Show hover with a quick color or surface change. Keep scale for a small press-down on buttons."
+    },
+    {
+      "rule": "hover-scale",
+      "family": "motion",
+      "severity": "minor",
+      "file": "app\\globals.css",
+      "line": 476,
+      "snippet": ".product-card:hover {",
+      "message": "Cards that grow on hover.",
+      "fix": "Show hover with a quick color or surface change. Keep scale for a small press-down on buttons."
+    },
+    {
+      "rule": "invented-stat",
+      "family": "truthfulness",
+      "severity": "minor",
+      "file": "app\\nosotros\\page.tsx",
+      "line": 65,
+      "snippet": "<span>5%</span>",
+      "message": "Hard-coded statistic in the interface.",
+      "fix": "Compute it from real data, or mark it as placeholder content. Stat tiles with invented numbers mislead users."
+    },
+    {
+      "rule": "transition-all",
+      "family": "motion",
+      "severity": "minor",
+      "file": "components\\ui\\accordion.tsx",
+      "line": 36,
+      "snippet": "'focus-visible:ring-ring/50 focus-visible:border-ring focus-visible:after:border-ring **:data-[slot=accordion-trigger-ic",
+      "message": "Transition on every property (first use in this file).",
+      "fix": "Name the properties: transition-colors, or transition-[transform,opacity]. Never animate width, height, top, or left."
+    },
+    {
+      "rule": "reduced-motion",
+      "family": "motion",
+      "severity": "minor",
+      "file": "components\\ui\\accordion.tsx",
+      "line": 63,
+      "snippet": "className=\"data-open:animate-accordion-down data-closed:animate-accordion-up text-sm overflow-hidden\"",
+      "message": "Animation with no prefers-reduced-motion fallback (first use in this file).",
+      "fix": "Add a @media (prefers-reduced-motion: reduce) fallback, guard the class with a motion-reduce: variant, or check useReducedMotion() / AccessibilityInfo in JS."
+    },
+    {
+      "rule": "reduced-motion",
+      "family": "motion",
+      "severity": "minor",
+      "file": "components\\ui\\alert-dialog.tsx",
+      "line": 33,
+      "snippet": "'data-open:animate-in data-closed:animate-out data-closed:fade-out-0 data-open:fade-in-0 bg-black/10 duration-100 suppor",
+      "message": "Animation with no prefers-reduced-motion fallback (first use in this file).",
+      "fix": "Add a @media (prefers-reduced-motion: reduce) fallback, guard the class with a motion-reduce: variant, or check useReducedMotion() / AccessibilityInfo in JS."
+    },
+    {
+      "rule": "status-dot",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "components\\ui\\avatar.tsx",
+      "line": 94,
+      "snippet": "'bg-muted text-muted-foreground size-8 rounded-full text-sm group-has-data-[size=lg]/avatar-group:size-10 group-has-data",
+      "message": "Small colored dot. Decorative dots next to labels are a common generated tell.",
+      "fix": "Keep it only if it shows a real status the user acts on, with a text label or shape, never color alone. Otherwise delete it."
+    },
+    {
+      "rule": "transition-all",
+      "family": "motion",
+      "severity": "minor",
+      "file": "components\\ui\\badge.tsx",
+      "line": 8,
+      "snippet": "'group/badge inline-flex h-5 w-fit shrink-0 items-center justify-center gap-1 overflow-hidden rounded-4xl border border-",
+      "message": "Transition on every property (first use in this file).",
+      "fix": "Name the properties: transition-colors, or transition-[transform,opacity]. Never animate width, height, top, or left."
+    },
+    {
+      "rule": "transition-all",
+      "family": "motion",
+      "severity": "minor",
+      "file": "components\\ui\\button.tsx",
+      "line": 7,
+      "snippet": "\"group/button inline-flex shrink-0 items-center justify-center rounded-lg border border-transparent bg-clip-padding text",
+      "message": "Transition on every property (first use in this file).",
+      "fix": "Name the properties: transition-colors, or transition-[transform,opacity]. Never animate width, height, top, or left."
+    },
+    {
+      "rule": "reduced-motion",
+      "family": "motion",
+      "severity": "minor",
+      "file": "components\\ui\\combobox.tsx",
+      "line": 114,
+      "snippet": "'bg-popover text-popover-foreground data-open:animate-in data-closed:animate-out data-closed:fade-out-0 data-open:fade-i",
+      "message": "Animation with no prefers-reduced-motion fallback (first use in this file).",
+      "fix": "Add a @media (prefers-reduced-motion: reduce) fallback, guard the class with a motion-reduce: variant, or check useReducedMotion() / AccessibilityInfo in JS."
+    },
+    {
+      "rule": "reduced-motion",
+      "family": "motion",
+      "severity": "minor",
+      "file": "components\\ui\\context-menu.tsx",
+      "line": 56,
+      "snippet": "'data-open:animate-in data-closed:animate-out data-closed:fade-out-0 data-open:fade-in-0 data-closed:zoom-out-95 data-op",
+      "message": "Animation with no prefers-reduced-motion fallback (first use in this file).",
+      "fix": "Add a @media (prefers-reduced-motion: reduce) fallback, guard the class with a motion-reduce: variant, or check useReducedMotion() / AccessibilityInfo in JS."
+    },
+    {
+      "rule": "reduced-motion",
+      "family": "motion",
+      "severity": "minor",
+      "file": "components\\ui\\dialog.tsx",
+      "line": 34,
+      "snippet": "'fixed inset-0 isolate z-50 bg-black/10 duration-100 supports-backdrop-filter:backdrop-blur-xs data-open:animate-in data",
+      "message": "Animation with no prefers-reduced-motion fallback (first use in this file).",
+      "fix": "Add a @media (prefers-reduced-motion: reduce) fallback, guard the class with a motion-reduce: variant, or check useReducedMotion() / AccessibilityInfo in JS."
+    },
+    {
+      "rule": "status-dot",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "components\\ui\\drawer.tsx",
+      "line": 92,
+      "snippet": "'after:block after:shrink-0 after:rounded-full after:bg-muted group-data-[swipe-axis=y]/drawer-popup:h-3 group-data-[swi",
+      "message": "Small colored dot. Decorative dots next to labels are a common generated tell.",
+      "fix": "Keep it only if it shows a real status the user acts on, with a text label or shape, never color alone. Otherwise delete it."
+    },
+    {
+      "rule": "reduced-motion",
+      "family": "motion",
+      "severity": "minor",
+      "file": "components\\ui\\dropdown-menu.tsx",
+      "line": 45,
+      "snippet": "'z-50 max-h-(--available-height) w-(--anchor-width) min-w-32 origin-(--transform-origin) overflow-x-hidden overflow-y-au",
+      "message": "Animation with no prefers-reduced-motion fallback (first use in this file).",
+      "fix": "Add a @media (prefers-reduced-motion: reduce) fallback, guard the class with a motion-reduce: variant, or check useReducedMotion() / AccessibilityInfo in JS."
+    },
+    {
+      "rule": "reduced-motion",
+      "family": "motion",
+      "severity": "minor",
+      "file": "components\\ui\\hover-card.tsx",
+      "line": 41,
+      "snippet": "'data-open:animate-in data-closed:animate-out data-closed:fade-out-0 data-open:fade-in-0 data-closed:zoom-out-95 data-op",
+      "message": "Animation with no prefers-reduced-motion fallback (first use in this file).",
+      "fix": "Add a @media (prefers-reduced-motion: reduce) fallback, guard the class with a motion-reduce: variant, or check useReducedMotion() / AccessibilityInfo in JS."
+    },
+    {
+      "rule": "transition-all",
+      "family": "motion",
+      "severity": "minor",
+      "file": "components\\ui\\input-otp.tsx",
+      "line": 58,
+      "snippet": "'dark:bg-input/30 border-input data-[active=true]:border-ring data-[active=true]:ring-ring/50 data-[active=true]:aria-in",
+      "message": "Transition on every property (first use in this file).",
+      "fix": "Name the properties: transition-colors, or transition-[transform,opacity]. Never animate width, height, top, or left."
+    },
+    {
+      "rule": "reduced-motion",
+      "family": "motion",
+      "severity": "minor",
+      "file": "components\\ui\\input-otp.tsx",
+      "line": 66,
+      "snippet": "<div className=\"animate-caret-blink bg-foreground h-4 w-px duration-1000\" />",
+      "message": "Animation with no prefers-reduced-motion fallback (first use in this file).",
+      "fix": "Add a @media (prefers-reduced-motion: reduce) fallback, guard the class with a motion-reduce: variant, or check useReducedMotion() / AccessibilityInfo in JS."
+    },
+    {
+      "rule": "reduced-motion",
+      "family": "motion",
+      "severity": "minor",
+      "file": "components\\ui\\menubar.tsx",
+      "line": 84,
+      "snippet": "'bg-popover text-popover-foreground data-open:animate-in data-open:fade-in-0 data-open:zoom-in-95 data-[side=bottom]:sli",
+      "message": "Animation with no prefers-reduced-motion fallback (first use in this file).",
+      "fix": "Add a @media (prefers-reduced-motion: reduce) fallback, guard the class with a motion-reduce: variant, or check useReducedMotion() / AccessibilityInfo in JS."
+    },
+    {
+      "rule": "transition-all",
+      "family": "motion",
+      "severity": "minor",
+      "file": "components\\ui\\navigation-menu.tsx",
+      "line": 59,
+      "snippet": "'hover:bg-muted focus:bg-muted data-open:hover:bg-muted data-open:focus:bg-muted data-open:bg-muted/50 focus-visible:rin",
+      "message": "Transition on every property (first use in this file).",
+      "fix": "Name the properties: transition-colors, or transition-[transform,opacity]. Never animate width, height, top, or left."
+    },
+    {
+      "rule": "reduced-motion",
+      "family": "motion",
+      "severity": "minor",
+      "file": "components\\ui\\navigation-menu.tsx",
+      "line": 90,
+      "snippet": "'data-[motion^=from-]:animate-in data-[motion^=to-]:animate-out data-[motion^=from-]:fade-in data-[motion^=to-]:fade-out",
+      "message": "Animation with no prefers-reduced-motion fallback (first use in this file).",
+      "fix": "Add a @media (prefers-reduced-motion: reduce) fallback, guard the class with a motion-reduce: variant, or check useReducedMotion() / AccessibilityInfo in JS."
+    },
+    {
+      "rule": "reduced-motion",
+      "family": "motion",
+      "severity": "minor",
+      "file": "components\\ui\\popover.tsx",
+      "line": 40,
+      "snippet": "'bg-popover text-popover-foreground data-open:animate-in data-closed:animate-out data-closed:fade-out-0 data-open:fade-i",
+      "message": "Animation with no prefers-reduced-motion fallback (first use in this file).",
+      "fix": "Add a @media (prefers-reduced-motion: reduce) fallback, guard the class with a motion-reduce: variant, or check useReducedMotion() / AccessibilityInfo in JS."
+    },
+    {
+      "rule": "transition-all",
+      "family": "motion",
+      "severity": "minor",
+      "file": "components\\ui\\progress.tsx",
+      "line": 48,
+      "snippet": "className={cn('bg-primary h-full transition-all', className)}",
+      "message": "Transition on every property (first use in this file).",
+      "fix": "Name the properties: transition-colors, or transition-[transform,opacity]. Never animate width, height, top, or left."
+    },
+    {
+      "rule": "status-dot",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "components\\ui\\radio-group.tsx",
+      "line": 32,
+      "snippet": "<span className=\"bg-primary-foreground absolute top-1/2 left-1/2 size-2 -translate-x-1/2 -translate-y-1/2 rounded-full\" ",
+      "message": "Small colored dot. Decorative dots next to labels are a common generated tell.",
+      "fix": "Keep it only if it shows a real status the user acts on, with a text label or shape, never color alone. Otherwise delete it."
+    },
+    {
+      "rule": "reduced-motion",
+      "family": "motion",
+      "severity": "minor",
+      "file": "components\\ui\\select.tsx",
+      "line": 87,
+      "snippet": "'relative isolate z-50 max-h-(--available-height) w-(--anchor-width) min-w-36 origin-(--transform-origin) overflow-x-hid",
+      "message": "Animation with no prefers-reduced-motion fallback (first use in this file).",
+      "fix": "Add a @media (prefers-reduced-motion: reduce) fallback, guard the class with a motion-reduce: variant, or check useReducedMotion() / AccessibilityInfo in JS."
+    },
+    {
+      "rule": "transition-all",
+      "family": "motion",
+      "severity": "minor",
+      "file": "components\\ui\\sidebar.tsx",
+      "line": 292,
+      "snippet": "'hover:after:bg-sidebar-border absolute inset-y-0 z-20 hidden w-4 transition-all ease-linear group-data-[side=left]:-rig",
+      "message": "Transition on every property (first use in this file).",
+      "fix": "Name the properties: transition-colors, or transition-[transform,opacity]. Never animate width, height, top, or left."
+    },
+    {
+      "rule": "status-dot",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "components\\ui\\slider.tsx",
+      "line": 33,
+      "snippet": "className=\"bg-muted rounded-full data-horizontal:h-1 data-horizontal:w-full data-vertical:h-full data-vertical:w-1 relat",
+      "message": "Small colored dot. Decorative dots next to labels are a common generated tell.",
+      "fix": "Keep it only if it shows a real status the user acts on, with a text label or shape, never color alone. Otherwise delete it."
+    },
+    {
+      "rule": "status-dot",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "components\\ui\\slider.tsx",
+      "line": 44,
+      "snippet": "className=\"border-ring ring-ring/50 relative size-3 rounded-full border bg-white transition-[color,box-shadow] after:abs",
+      "message": "Small colored dot. Decorative dots next to labels are a common generated tell.",
+      "fix": "Keep it only if it shows a real status the user acts on, with a text label or shape, never color alone. Otherwise delete it."
+    },
+    {
+      "rule": "transition-all",
+      "family": "motion",
+      "severity": "minor",
+      "file": "components\\ui\\switch.tsx",
+      "line": 19,
+      "snippet": "'peer group/switch relative inline-flex shrink-0 items-center rounded-full border border-transparent transition-all outl",
+      "message": "Transition on every property (first use in this file).",
+      "fix": "Name the properties: transition-colors, or transition-[transform,opacity]. Never animate width, height, top, or left."
+    },
+    {
+      "rule": "status-dot",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "components\\ui\\switch.tsx",
+      "line": 26,
+      "snippet": "className=\"pointer-events-none block rounded-full bg-background ring-0 transition-transform group-data-[size=default]/sw",
+      "message": "Small colored dot. Decorative dots next to labels are a common generated tell.",
+      "fix": "Keep it only if it shows a real status the user acts on, with a text label or shape, never color alone. Otherwise delete it."
+    },
+    {
+      "rule": "transition-all",
+      "family": "motion",
+      "severity": "minor",
+      "file": "components\\ui\\tabs.tsx",
+      "line": 61,
+      "snippet": "\"relative inline-flex h-[calc(100%-1px)] flex-1 items-center justify-center gap-1.5 rounded-md border border-transparent",
+      "message": "Transition on every property (first use in this file).",
+      "fix": "Name the properties: transition-colors, or transition-[transform,opacity]. Never animate width, height, top, or left."
+    },
+    {
+      "rule": "transition-all",
+      "family": "motion",
+      "severity": "minor",
+      "file": "components\\ui\\toggle.tsx",
+      "line": 9,
+      "snippet": "\"hover:text-foreground aria-pressed:bg-muted focus-visible:border-ring focus-visible:ring-ring/50 aria-invalid:ring-dest",
+      "message": "Transition on every property (first use in this file).",
+      "fix": "Name the properties: transition-colors, or transition-[transform,opacity]. Never animate width, height, top, or left."
+    },
+    {
+      "rule": "reduced-motion",
+      "family": "motion",
+      "severity": "minor",
+      "file": "components\\ui\\tooltip.tsx",
+      "line": 53,
+      "snippet": "'z-50 inline-flex w-fit max-w-xs origin-(--transform-origin) items-center gap-1.5 rounded-md bg-foreground px-3 py-1.5 t",
+      "message": "Animation with no prefers-reduced-motion fallback (first use in this file).",
+      "fix": "Add a @media (prefers-reduced-motion: reduce) fallback, guard the class with a motion-reduce: variant, or check useReducedMotion() / AccessibilityInfo in JS."
+    }
+  ]
+}
